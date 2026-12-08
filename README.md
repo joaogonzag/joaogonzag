@@ -50,5 +50,5 @@ Essa experiência contribuiu para desenvolver minha capacidade de compreender pr
 
 ## Contato
 
-- [LinkedIn](https:/www.linkedin.com/in/jpgonzaga/)
+- [LinkedIn](https://www.linkedin.com/in/jpgonzaga/)
 - [GitHub](https://github.com/joaogonzag)
